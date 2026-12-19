@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;word-break:keep-all;font-family:'Noto Sans KR',sans-serif;color:#1C2B4F;background:#F4F2EE}a{color:#8A6A43}
+.top{background:#1C2B4F;padding:14px 28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}.logo .wm{height:22px;width:auto}.logo span{font-size:12px;color:#C8A66E}
+nav{display:flex;flex-wrap:wrap;gap:2px 20px;align-items:center}nav a{color:#F4F2EE;text-decoration:none;padding:10px 0;font-size:15px}nav a[aria-current]{color:#C8A66E;font-weight:700}
+nav .cta{background:#C8A66E;color:#1C2B4F;padding:10px 18px;border-radius:4px;font-weight:700}
+footer{background:#14203B;color:#AEB7CB;font-size:13px;line-height:1.8;padding:32px 28px}footer .fw{height:18px;width:auto}footer p{max-width:1180px;margin:12px 0 0}
+.hero{background:#1C2B4F;color:#F4F2EE;padding:120px 28px}.hero>div{max-width:1180px;margin:0 auto}.eye{color:#C8A66E;letter-spacing:3px;font-size:13px;font-weight:700;margin:0}
+.hero h1{font-family:'Noto Serif KR',serif;font-size:clamp(32px,5vw,56px);margin:16px 0}.hero p{font-size:18px;line-height:1.7;color:#D5DAE5}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btns a{min-height:48px;line-height:48px;padding:0 24px;border-radius:4px;text-decoration:none;font-weight:700}.b1{background:#C8A66E;color:#1C2B4F}.b2{border:1px solid #C8A66E;color:#F4F2EE}
+.quick{max-width:1180px;margin:-48px auto 0;padding:0 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.quick a{background:#fff;padding:28px;border-radius:4px;text-decoration:none;color:#1C2B4F;display:flex;flex-direction:column;gap:6px;box-shadow:0 2px 8px rgba(0,0,0,.06)}.quick b{font-size:19px}.quick span{font-size:14px;color:#5C554D}
+.call{max-width:1180px;margin:72px auto;padding:0 28px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline}.call p{margin:0;font-weight:700;color:#8A6A43}.call a{font-size:28px;font-weight:700;color:#1C2B4F;text-decoration:none}
+@media(max-width:700px){.hero{padding:72px 20px}.top{padding:12px 16px}}
